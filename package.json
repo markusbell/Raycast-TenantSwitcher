@@ -1,0 +1,41 @@
+{
+  "name": "bells-tenant-switcher",
+  "title": "BELLS Tenant Switcher",
+  "description": "Open Microsoft portals for saved tenants using tenant-specific browser profiles.",
+  "icon": "icon.png",
+  "author": "mazakane",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "switch-tenant",
+      "title": "Switch Microsoft Tenant",
+      "description": "Choose a tenant and open a Microsoft portal.",
+      "mode": "view"
+    },
+    {
+      "name": "manage-tenants",
+      "title": "Manage Microsoft Tenants",
+      "description": "Add tenants and configure browser profiles.",
+      "mode": "view"
+    }
+  ],
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  },
+  "dependencies": {
+    "@raycast/api": "^2.18.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3"
+  }
+}
